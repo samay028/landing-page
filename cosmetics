@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBSK Cosmetics - Verified Wholesale Cosmetics Delivered Across India</title>
+    <meta name="description" content="Get genuine branded cosmetics at wholesale prices. Low MOQ, fast shipping, no middlemen. Trusted B2B wholesale cosmetic supplier across India.">
+    
+    <!-- Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .sticky-form {
+            position: fixed;
+            top: 50%;
+            right: 20px;
+            transform: translateY(-50%);
+            z-index: 1000;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1001;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .product-card {
+            transition: all 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .brand-logo {
+            transition: all 0.3s ease;
+            filter: grayscale(100%);
+        }
+        
+        .brand-logo:hover {
+            filter: grayscale(0%);
+            transform: scale(1.05);
+        }
+        
+        @media (max-width: 768px) {
+            .sticky-form {
+                position: relative;
+                top: auto;
+                right: auto;
+                transform: none;
+                margin: 20px auto;
+                width: 95%;
+                max-width: 400px;
+            }
+        }
+        
+        .icon-cosmetics {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20 relative overflow-hidden">
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 text-center lg:text-left mb-10 lg:mb-0">
+                    <!-- Logo -->
+                    <div class="mb-8">
+                        <h1 class="text-3xl font-bold">BBSK COSMETICS</h1>
+                        <div class="w-20 h-1 bg-white mt-2"></div>
+                    </div>
+                    
+                    <!-- Headlines -->
+                    <h2 class="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
+                        Verified Wholesale Cosmetics.
+                        <span class="block text-yellow-300">Delivered Across India.</span>
+                    </h2>
+                    
+                    <p class="text-xl lg:text-2xl mb-8 opacity-90">
+                        Get genuine branded products at wholesale prices — low MOQ, fast shipping, no middlemen.
+                    </p>
+                    
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#contact-form" class="bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-bold py-4 px-8 rounded-full text-lg transition duration-300 inline-flex items-center justify-center">
+                            <i class="fas fa-fire mr-2"></i>
+                            Get Rate List Now
+                        </a>
+                        <a href="https://wa.me/919876543210" target="_blank" class="bg-green-500 hover:bg-green-400 text-white font-bold py-4 px-8 rounded-full text-lg transition duration-300 inline-flex items-center justify-center">
+                            <i class="fab fa-whatsapp mr-2"></i>
+                            WhatsApp Now
+                        </a>
+                    </div>
+                    
+                    <!-- Trust Badges -->
+                    <div class="mt-8 flex flex-wrap gap-4 justify-center lg:justify-start">
+                        <div class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm">
+                            <i class="fas fa-check-circle mr-2"></i>GST Bill Included
+                        </div>
+                        <div class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm">
+                            <i class="fas fa-shipping-fast mr-2"></i>Low MOQ
+                        </div>
+                        <div class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm">
+                            <i class="fas fa-shield-alt mr-2"></i>100% Authentic
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="relative">
+                        <div class="bg-white p-8 rounded-3xl shadow-2xl max-w-md mx-auto">
+                            <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Get Wholesale Rates</h3>
+                            <form class="space-y-4">
+                                <input type="text" placeholder="Your Name" class="w-full p-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500" required>
+                                <input type="tel" placeholder="WhatsApp Number" class="w-full p-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500" required>
+                                <input type="email" placeholder="Email (Optional)" class="w-full p-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500">
+                                <select class="w-full p-4 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500" required>
+                                    <option value="">Business Type</option>
+                                    <option value="salon">Salon</option>
+                                    <option value="retail">Retail Store</option>
+                                    <option value="reseller">Reseller</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <button type="submit" class="w-full bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-bold py-4 px-6 rounded-xl transition duration-300">
+                                    <i class="fas fa-paper-plane mr-2"></i>Send Me Rate List
+                                </button>
+                            </form>
+                            <p class="text-gray-600 text-sm mt-4 text-center">
+                                <i class="fas fa-lock mr-1"></i>Get prices + catalog on WhatsApp within 12 hours. No spam.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Offer -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold gradient-text mb-6">
+                    <i class="fas fa-handshake mr-4"></i>Your Trusted B2B Wholesale Cosmetic Partner
+                </h2>
+                <p class="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
+                    We supply <strong>verified branded cosmetics</strong> in bulk to salons, retailers, e-commerce sellers, and resellers.
+                    No fake listings. No app traps. Just transparent rates, fast delivery & personal assistance.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 max-w-4xl mx-auto">
+                <div class="text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-receipt text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-800 mb-2">GST Bill Included</h3>
+                </div>
+                <div class="text-center">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-box-open text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-800 mb-2">Low Minimum Order</h3>
+                </div>
+                <div class="text-center">
+                    <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-star text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-800 mb-2">Tier-1 Brand Access</h3>
+                </div>
+                <div class="text-center">
+                    <div class="bg-yellow-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shipping-fast text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-800 mb-2">Pan India Shipping</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl lg:text-5xl font-bold text-center gradient-text mb-16">
+                <i class="fas fa-th-large mr-4"></i>Explore Our Product Range
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 max-w-6xl mx-auto">
+                <!-- Skincare -->
+                <div class="product-card bg-white p-8 rounded-2xl shadow-lg text-center hover:shadow-xl">
+                    <div class="icon-cosmetics bg-pink-100 mx-auto">
+                        <i class="fas fa-tint text-pink-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Skincare</h3>
+                    <p class="text-gray-600 text-sm">Cleansers, Moisturizers, Face Wash</p>
+                </div>
+                
+                <!-- Makeup -->
+                <div class="product-card bg-white p-8 rounded-2xl shadow-lg text-center hover:shadow-xl">
+                    <div class="icon-cosmetics bg-red-100 mx-auto">
+                        <i class="fas fa-palette text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Makeup</h3>
+                    <p class="text-gray-600 text-sm">Lipsticks, Foundation, Eyeliner</p>
+                </div>
+                
+                <!-- Body & Bath -->
+                <div class="product-card bg-white p-8 rounded-2xl shadow-lg text-center hover:shadow-xl">
+                    <div class="icon-cosmetics bg-blue-100 mx-auto">
+                        <i class="fas fa-bath text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Body & Bath</h3>
+                    <p class="text-gray-600 text-sm">Body Wash, Lotions, Scrubs</p>
+                </div>
+                
+                <!-- Haircare -->
+                <div class="product-card bg-white p-8 rounded-2xl shadow-lg text-center hover:shadow-xl">
+                    <div class="icon-cosmetics bg-green-100 mx-auto">
+                        <i class="fas fa-cut text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Haircare</h3>
+                    <p class="text-gray-600 text-sm">Shampoo, Conditioner, Hair Oil</p>
+                </div>
+                
+                <!-- Serums & Oils -->
+                <div class="product-card bg-white p-8 rounded-2xl shadow-lg text-center hover:shadow-xl">
+                    <div class="icon-cosmetics bg-purple-100 mx-auto">
+                        <i class="fas fa-eye-dropper text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Serums & Oils</h3>
+                    <p class="text-gray-600 text-sm">Face Serums, Essential Oils</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands We Supply -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl lg:text-5xl font-bold gradient-text mb-6">
+                <i class="fas fa-award mr-4"></i>Top Brands. 100% Authentic.
+            </h2>
+            <p class="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
+                We work with <strong>verified suppliers</strong> to deliver 100% genuine products. 
+                You focus on selling — we handle sourcing.
+            </p>
+            
+            <!-- Brand Logos Placeholder -->
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 mb-16">
+                <div class="brand-logo bg-gray-100 h-24 rounded-xl flex items-center justify-center">
+                    <span class="text-gray-600 font-bold">Lakmé</span>
+                </div>
+                <div class="brand-logo bg-gray-100 h-24 rounded-xl flex items-center justify-center">
+                    <span class="text-gray-600 font-bold">L'Oréal</span>
+                </div>
+                <div class="brand-logo bg-gray-100 h-24 rounded-xl flex items-center justify-center">
+                    <span class="text-gray-600 font-bold">Mamaearth</span>
+                </div>
+                <div class="brand-logo bg-gray-100 h-24 rounded-xl flex items-center justify-center">
+                    <span class="text-gray-600 font-bold">Plum</span>
+                </div>
+                <div class="brand-logo bg-gray-100 h-24 rounded-xl flex items-center justify-center">
+                    <span class="text-gray-600 font-bold">Nykaa</span>
+                </div>
+                <div class="brand-logo bg-gray-100 h-24 rounded-xl flex items-center justify-center">
+                    <span class="text-gray-600 font-bold">WOW</span>
+                </div>
+            </div>
+            
+            <!-- Trust Badges -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+                <div class="flex items-center justify-center bg-green-50 p-6 rounded-xl">
+                    <i class="fas fa-certificate text-green-600 text-2xl mr-4"></i>
+                    <div class="text-left">
+                        <h3 class="font-bold text-gray-800">Brand Authorized</h3>
+                        <p class="text-gray-600 text-sm">Direct partnerships</p>
+                    </div>
+                </div>
+                <div class="flex items-center justify-center bg-blue-50 p-6 rounded-xl">
+                    <i class="fas fa-shield-check text-blue-600 text-2xl mr-4"></i>
+                    <div class="text-left">
+                        <h3 class="font-bold text-gray-800">Batch Verified</h3>
+                        <p class="text-gray-600 text-sm">Safe for resale</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose BBSK -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl lg:text-5xl font-bold text-center gradient-text mb-16">
+                <i class="fas fa-thumbs-up mr-4"></i>What Makes BBSK Different
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-truck text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">48-Hour Dispatch</h3>
+                    <p class="text-gray-600">Fast processing and pan India delivery network</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-boxes text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Small MOQ</h3>
+                    <p class="text-gray-600">Buy what you need, when you need it</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fab fa-whatsapp text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">WhatsApp Support</h3>
+                    <p class="text-gray-600">Get rates directly on WhatsApp</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-lock text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">100% Original Guarantee</h3>
+                    <p class="text-gray-600">Authentic brand products only</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="bg-yellow-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-file-invoice text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Transparent GST Billing</h3>
+                    <p class="text-gray-600">Proper invoicing for your business</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-headset text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Dedicated Support</h3>
+                    <p class="text-gray-600">Personal assistance, not just app listings</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl lg:text-5xl font-bold text-center gradient-text mb-16">
+                <i class="fas fa-comments mr-4"></i>What Our Clients Say
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-pink-100 w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-pink-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Ayesha</h4>
+                            <p class="text-gray-600 text-sm">Salon Owner, Pune</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"BBSK helped me get authentic brands at 30% cheaper than my local supplier. Great quality and fast delivery!"</p>
+                    <div class="flex text-yellow-400 mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Pratik</h4>
+                            <p class="text-gray-600 text-sm">Online Seller, Jaipur</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"As a reseller, I got timely deliveries & full support via WhatsApp. Much better than other B2B platforms."</p>
+                    <div class="flex text-yellow-400 mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact-form" class="py-20 gradient-bg text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-8">Ready to Get Started?</h2>
+            <p class="text-xl mb-12 opacity-90">Get your wholesale rate list and start ordering today</p>
+            
+            <div class="max-w-2xl mx-auto bg-white bg-opacity-10 p-8 rounded-3xl backdrop-blur-sm">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <input type="text" placeholder="Your Name" class="w-full p-4 border border-white border-opacity-30 bg-white bg-opacity-20 text-white placeholder-white placeholder-opacity-70 rounded-xl focus:outline-none focus:ring-2 focus:ring-yellow-400" required>
+                        <input type="tel" placeholder="WhatsApp Number" class="w-full p-4 border border-white border-opacity-30 bg-white bg-opacity-20 text-white placeholder-white placeholder-opacity-70 rounded-xl focus:outline-none focus:ring-2 focus:ring-yellow-400" required>
+                    </div>
+                    <input type="email" placeholder="Email Address" class="w-full p-4 border border-white border-opacity-30 bg-white bg-opacity-20 text-white placeholder-white placeholder-opacity-70 rounded-xl focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                    <select class="w-full p-4 border border-white border-opacity-30 bg-white bg-opacity-20 text-white rounded-xl focus:outline-none focus:ring-2 focus:ring-yellow-400" required>
+                        <option value="" class="text-gray-800">Select Business Type</option>
+                        <option value="salon" class="text-gray-800">Salon</option>
+                        <option value="retail" class="text-gray-800">Retail Store</option>
+                        <option value="reseller" class="text-gray-800">Reseller</option>
+                        <option value="other" class="text-gray-800">Other</option>
+                    </select>
+                    <button type="submit" class="w-full bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-bold py-4 px-6 rounded-xl text-lg transition duration-300">
+                        <i class="fas fa-paper-plane mr-2"></i>Get My Rate List Now
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Company Info -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">BBSK COSMETICS</h3>
+                    <p class="text-gray-400 mb-4">Your trusted partner for wholesale cosmetics across India. Authentic products, competitive prices, reliable service.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://wa.me/919876543210" target="_blank" class="bg-green-500 hover:bg-green-400 p-3 rounded-full transition duration-300">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                        </a>
+                        <a href="mailto:info@bbskcosmetics.in" class="bg-blue-500 hover:bg-blue-400 p-3 rounded-full transition duration-300">
+                            <i class="fas fa-envelope text-xl"></i>
+                        </a>
+                        <a href="tel:+919876543210" class="bg-purple-500 hover:bg-purple-400 p-3 rounded-full transition duration-300">
+                            <i class="fas fa-phone text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Contact Info -->
+            <div>
+                    <h4 class="text-xl font-bold mb-4">Contact Information</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fab fa-whatsapp text-green-400 mr-3"></i>
+                            <span>+91-8492999292</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-blue-400 mr-3"></i>
+                            <span>gsamay028@gmail.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-purple-400 mr-3"></i>
+                            <span>+91-8492999292</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Location -->
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Our Location</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-red-400 mr-3 mt-1"></i>
+                            <div>
+                                <p>BBSK COSMETICS</p>
+                                <p>Shop no. 1,3&4, JDA CC COMPLEX</p>
+                                <p>Old Hospital Rd, SHALAMAR, Pakki Dhaki</p>
+                                <p>Jammu, Jammu and Kashmir - 180001</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-clock text-yellow-400 mr-3"></i>
+                            <span>Mon-Sat: 10 AM - 7 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-400">© 2025 BBSK Cosmetics. All Rights Reserved. | Serving wholesale cosmetic needs across India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Button -->
+    <a href="https://wa.me/918492999292?text=Hi,%20I%20want%20wholesale%20cosmetics%20rate%20list" target="_blank" class="floating-whatsapp bg-green-500 hover:bg-green-400 text-white p-4 rounded-full shadow-lg transition duration-300">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- JavaScript for Form Handling -->
+    <script>
+        // Form submission handling
+        document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const formData = new FormData(this);
+                const name = formData.get('name') || this.querySelector('input[type="text"]').value;
+                const phone = formData.get('phone') || this.querySelector('input[type="tel"]').value;
+                
+                const message = Hi, I'm ${name}. I want wholesale cosmetics rate list. My WhatsApp: ${phone};
+                const whatsappUrl = https://wa.me/919876543210?text=${encodeURIComponent(message)};
+                
+                window.open(whatsappUrl, '_blank');
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
